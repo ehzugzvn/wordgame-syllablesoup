@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Syllable Soup — stir chunks into words</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>🥣 SYLLABLE SOUP</h1>
+    <p class="tag">The pot is full of syllable chunks. Stir two or three together into a real word before the soup goes cold!</p>
+  </header>
+  <section id="howto">
+    <strong>HOW TO PLAY:</strong> Click chunks in the pot to drop them into your bowl, in order.
+    Press <b>SERVE</b> — if they spell a real word you score (longer word = more points, 3 chunks = ×2).
+    Wrong word? It splashes back and costs 5 seconds. <b>STIR</b> reshuffles the pot.
+    You have <b>90 seconds</b>. Golden chunks are worth double. The twist: you never type letters — you cook with whole syllables.
+  </section>
+  <section id="hud">
+    <div>⏱ <span id="time">90</span>s</div>
+    <div>⭐ Score <span id="score">0</span></div>
+    <div>🍲 Words <span id="words">0</span></div>
+    <div>🔥 Streak <span id="streak">0</span></div>
+  </section>
+  <div id="timerbar"><div id="timerfill"></div></div>
+  <section id="pot" aria-label="syllable chunks"></section>
+  <section id="bowlwrap">
+    <div id="bowl"><span id="bowltext">your bowl is empty…</span></div>
+    <div id="buttons">
+      <button id="serve">SERVE 🍽</button>
+      <button id="undo">↩ take back</button>
+      <button id="stir">STIR 🥄</button>
+    </div>
+  </section>
+  <p id="feedback">Pick a chunk to start cooking.</p>
+  <section id="served"><h2>Served so far</h2><ul id="servedlist"></ul></section>
+  <section id="end" hidden>
+    <h2 id="endtitle">Soup's cold!</h2>
+    <p id="endstats"></p>
+    <button id="again">COOK AGAIN</button>
+  </section>
+</main>
+<script src="src/data.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
