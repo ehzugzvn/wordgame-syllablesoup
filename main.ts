@@ -16,4 +16,4 @@ const dossier = buildDossier(out, {
   game_max_files: 993,
   game_max_bytes: 50331648,
 });
-writeFileSync(join(out, "dossier.json"), JSON.stringify(dossier));
+writeFileSync(join(out, "dossier.json"), dossier);
